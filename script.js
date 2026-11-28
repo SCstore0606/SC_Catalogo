@@ -8,33 +8,15 @@ const products = [
     name: "Adidas Campus 00s",
     description: "Colección de tenis Adidas.",
     models: [
-      {
-        image: "./img/Adidas_Campus_00s/Campus1.jpg"
-      },
-      {
-        image: "./img/Adidas_Campus_00s/Campus2.jpg"
-      },
-      {
-        image: "./img/Adidas_Campus_00s/Campus3.jpg"
-      },
-      {
-        image: "./img/Adidas_Campus_00s/Campus4.jpg"
-      },
-      {
-        image: "./img/Adidas_Campus_00s/Campus5.jpg"
-      },
-      {
-        image: "./img/Adidas_Campus_00s/Campus6.jpg"
-      },
-      {
-        image: "./img/Adidas_Campus_00s/Campus7.jpg"
-      },
-      {
-        image: "./img/Adidas_Campus_00s/Campus8.jpg"
-      },
-      {
-        image: "./img/Adidas_Campus_00s/Campus9.jpg"
-      }
+      { image: "./img/Adidas_Campus_00s/Campus1.jpg" },
+      { image: "./img/Adidas_Campus_00s/Campus2.jpg" },
+      { image: "./img/Adidas_Campus_00s/Campus3.jpg" },
+      { image: "./img/Adidas_Campus_00s/Campus4.jpg" },
+      { image: "./img/Adidas_Campus_00s/Campus5.jpg" },
+      { image: "./img/Adidas_Campus_00s/Campus6.jpg" },
+      { image: "./img/Adidas_Campus_00s/Campus7.jpg" },
+      { image: "./img/Adidas_Campus_00s/Campus8.jpg" },
+      { image: "./img/Adidas_Campus_00s/Campus9.jpg" }
     ]
   },  
   /* === Adidas Samba === */
@@ -43,18 +25,10 @@ const products = [
     name: "Adidas Samba",
     description: "Colección de tenis Adidas.",
     models: [
-      {
-        image: "./img/Adidas_Samba/Samba1.jpg"
-      },
-      {
-        image: "./img/Adidas_Samba/Samba2.jpg"
-      },
-      {
-        image: "./img/Adidas_Samba/Samba3.jpg"
-      },
-      {
-        image: "./img/Adidas_Samba/Samba4.jpg"
-      },
+      { image: "./img/Adidas_Samba/Samba1.jpg" },
+      { image: "./img/Adidas_Samba/Samba2.jpg" },
+      { image: "./img/Adidas_Samba/Samba3.jpg" },
+      { image: "./img/Adidas_Samba/Samba4.jpg" }
     ]
   }, 
   /* === Adidas Superstar === */
@@ -63,18 +37,10 @@ const products = [
     name: "Adidas Superstar",
     description: "Colección de tenis Adidas.",
     models: [
-      {
-        image: "./img/Adidas_Superstar/star1.jpg"
-      },
-      {
-        image: "./img/Adidas_Superstar/star2.jpg"
-      },
-      {
-        image: "./img/Adidas_Superstar/star3.jpg"
-      },
-      {
-        image: "./img/Adidas_Superstar/star4.jpg"
-      }
+      { image: "./img/Adidas_Superstar/star1.jpg" },
+      { image: "./img/Adidas_Superstar/star2.jpg" },
+      { image: "./img/Adidas_Superstar/star3.jpg" },
+      { image: "./img/Adidas_Superstar/star4.jpg" }
     ]
   }, 
   /* === Adidas Yessi === */
@@ -83,30 +49,14 @@ const products = [
     name: "Adidas Yessi",
     description: "Colección de tenis Adidas.",
     models: [
-      {
-        image: "./img/ADIDAS_YEZZY/yz1.jpg"
-      },
-      {
-        image: "./img/ADIDAS_YEZZY/yz2.jpg"
-      },
-      {
-        image: "./img/ADIDAS_YEZZY/yz3.jpg"
-      },
-      {
-        image: "./img/ADIDAS_YEZZY/yz4.jpg"
-      },
-      {
-        image: "./img/ADIDAS_YEZZY/yz5.jpg"
-      },
-      {
-        image: "./img/ADIDAS_YEZZY/yz6.jpg"
-      },
-      {
-        image: "./img/ADIDAS_YEZZY/yz7.jpg"
-      },
-      {
-        image: "./img/ADIDAS_YEZZY/yz8.jpg"
-      },
+      { image: "./img/ADIDAS_YEZZY/yz1.jpg" },
+      { image: "./img/ADIDAS_YEZZY/yz2.jpg" },
+      { image: "./img/ADIDAS_YEZZY/yz3.jpg" },
+      { image: "./img/ADIDAS_YEZZY/yz4.jpg" },
+      { image: "./img/ADIDAS_YEZZY/yz5.jpg" },
+      { image: "./img/ADIDAS_YEZZY/yz6.jpg" },
+      { image: "./img/ADIDAS_YEZZY/yz7.jpg" },
+      { image: "./img/ADIDAS_YEZZY/yz8.jpg" },
     ]
   }, 
   /* === Alexander McQueen === */
@@ -115,12 +65,8 @@ const products = [
     name: "Alexander McQueen",
     description: "Colección de tenis Alexander McQueen.",
     models: [
-      {
-        image: "./img/Alexander_McQUEEN/McQUEEN1.jpg"
-      },
-      {
-        image: "./img/Alexander_McQUEEN/McQUEEN2.jpg"
-      },
+      { image: "./img/Alexander_McQUEEN/McQUEEN1.jpg" },
+      { image: "./img/Alexander_McQUEEN/McQUEEN2.jpg" },
       {
         image: "./img/Alexander_McQUEEN/McQUEEN3.jpg"
       },
@@ -822,9 +768,9 @@ const products = [
   
 /* === Tenis Nuevos 1 === */
 {
-  category: "Tenis Nuevos",
-  name: "Tenis Nuevos 1",
-  description: "Colección de Tenis Nuevos.",
+  category: "Nuevos Modelos Tenis",
+  name: "Nuevos Modelos Tenis 1",
+  description: "Colección de Nuevos Modelos Tenis.",
   models: [
     { image: "./img2/TenisNuevos/tns1.jpeg" },
     { image: "./img2/TenisNuevos/tns2.jpeg" },
@@ -849,9 +795,9 @@ const products = [
 
 /* === Tenis Nuevos 2 === */
 {
-  category: "Tenis Nuevos",
-  name: "Tenis Nuevos 2",
-  description: "Colección de Tenis Nuevos.",
+  category: "Nuevos Modelos Tenis",
+  name: "Nuevos Modelos Tenis 2",
+  description: "Colección de Nuevos Modelos Tenis.",
   models: [
     { image: "./img2/TenisNuevos/tns19.jpeg" },
     { image: "./img2/TenisNuevos/tns20.jpeg" },
@@ -876,9 +822,9 @@ const products = [
 
 /* === Tenis Nuevos 3 === */
 {
-  category: "Tenis Nuevos",
-  name: "Tenis Nuevos 3",
-  description: "Colección de Tenis Nuevos.",
+  category: "Nuevos Modelos Tenis",
+  name: "Nuevos Modelos Tenis 3",
+  description: "Colección de Nuevos Modelos Tenis.",
   models: [
     { image: "./img2/TenisNuevos/tns37.jpeg" },
     { image: "./img2/TenisNuevos/tns38.jpeg" },
@@ -903,9 +849,9 @@ const products = [
 
 /* === Tenis Nuevos 4 === */
 {
-  category: "Tenis Nuevos",
-  name: "Tenis Nuevos 4",
-  description: "Colección de Tenis Nuevos.",
+  category: "Nuevos Modelos Tenis",
+  name: "Nuevos Modelos Tenis 4",
+  description: "Colección de Nuevos Modelos Tenis.",
   models: [
     { image: "./img2/TenisNuevos/tns55.jpeg" },
     { image: "./img2/TenisNuevos/tns56.jpeg" },
@@ -930,9 +876,9 @@ const products = [
 
 /* === Tenis Nuevos 5 === */
 {
-  category: "Tenis Nuevos",
-  name: "Tenis Nuevos 5",
-  description: "Colección de Tenis Nuevos.",
+  category: "Nuevos Modelos Tenis",
+  name: "Nuevos Modelos Tenis 5",
+  description: "Colección de Nuevos Modelos Tenis.",
   models: [
     { image: "./img2/TenisNuevos/tns73.jpeg" },
     { image: "./img2/TenisNuevos/tns74.jpeg" },
@@ -957,9 +903,9 @@ const products = [
 
 /* === Tenis Nuevos 6 === */
 {
-  category: "Tenis Nuevos",
-  name: "Tenis Nuevos 6",
-  description: "Colección de Tenis Nuevos.",
+  category: "Nuevos Modelos Tenis",
+  name: "Nuevos Modelos Tenis 6",
+  description: "Colección de Nuevos Modelos Tenis.",
   models: [
     { image: "./img2/TenisNuevos/tns91.jpeg" },
     { image: "./img2/TenisNuevos/tns92.jpeg" },
@@ -2055,7 +2001,10 @@ const products = [
     { image: "./img2/PerfumesOriginalesParaCaballero/PrHm9.jpeg" },
     { image: "./img2/PerfumesOriginalesParaCaballero/PrHm10.jpeg" },
     { image: "./img2/PerfumesOriginalesParaCaballero/PrHm11.jpeg" },
-    { image: "./img2/PerfumesOriginalesParaCaballero/PrHm12.jpeg" }
+    { image: "./img2/PerfumesOriginalesParaCaballero/PrHm12.jpeg" },
+    { image: "./img2/PerfumesOriginalesParaCaballero/PrHm13.jpeg" },
+    { image: "./img2/PerfumesOriginalesParaCaballero/PrHm14.jpeg" },
+    { image: "./img2/PerfumesOriginalesParaCaballero/PrHm15.jpeg" }
   ]
 },
 
@@ -2065,9 +2014,6 @@ const products = [
   name: "Perfumes Originales Para Caballeros 2",
   description: "Colección de Perfumes Originales Para Caballeros.",
   models: [
-    { image: "./img2/PerfumesOriginalesParaCaballero/PrHm13.jpeg" },
-    { image: "./img2/PerfumesOriginalesParaCaballero/PrHm14.jpeg" },
-    { image: "./img2/PerfumesOriginalesParaCaballero/PrHm15.jpeg" },
     { image: "./img2/PerfumesOriginalesParaCaballero/PrHm16.jpeg" },
     { image: "./img2/PerfumesOriginalesParaCaballero/PrHm17.jpeg" },
     { image: "./img2/PerfumesOriginalesParaCaballero/PrHm18.jpeg" },
@@ -2076,9 +2022,68 @@ const products = [
     { image: "./img2/PerfumesOriginalesParaCaballero/PrHm21.jpeg" },
     { image: "./img2/PerfumesOriginalesParaCaballero/PrHm22.jpeg" },
     { image: "./img2/PerfumesOriginalesParaCaballero/PrHm23.jpeg" },
-    { image: "./img2/PerfumesOriginalesParaCaballero/PrHm24.jpeg" }
+    { image: "./img2/PerfumesOriginalesParaCaballero/PrHm24.jpeg" },
+    { image: "./img2/PerfumesOriginalesParaDama/PrfODM20.jpeg" },
+    { image: "./img2/PerfumesOriginalesParaDama/PrfODM21.jpeg" },
+    { image: "./img2/PerfumesOriginalesParaDama/PrfODM22.jpeg" },
+    { image: "./img2/PerfumesOriginalesParaDama/PrfODM23.jpeg" },
+    { image: "./img2/PerfumesOriginalesParaDama/PrfODM24.jpeg" },
+    { image: "./img2/PerfumesOriginalesParaDama/PrfODM25.jpeg" },
+    { image: "./img2/PerfumesOriginalesParaDama/PrfODM26.jpeg" }
+
   ]
 },
+
+/* === Perfumes Originales Para Caballeros 3 === */
+{
+  category: "Perfumes Originales Para Caballeros",
+  name: "Perfumes Originales Para Caballeros 3",
+  description: "Colección de Perfumes Originales Para Caballeros.",
+  models: [
+    { image: "./img2/PerfumesOriginalesParaDama/PrfODM27.jpeg" },
+    { image: "./img2/PerfumesOriginalesParaDama/PrfODM28.jpeg" },
+    { image: "./img2/PerfumesOriginalesParaDama/PrfODM29.jpeg" },
+    { image: "./img2/PerfumesOriginalesParaDama/PrfODM30.jpeg" },
+    { image: "./img2/PerfumesOriginalesParaDama/PrfODM31.jpeg" },
+    { image: "./img2/PerfumesOriginalesParaDama/PrfODM32.jpeg" },
+    { image: "./img2/PerfumesOriginalesParaDama/PrfODM33.jpeg" },
+    { image: "./img2/PerfumesOriginalesParaDama/PrfODM34.jpeg" },
+    { image: "./img2/PerfumesOriginalesParaDama/PrfODM35.jpeg" },
+    { image: "./img2/PerfumesOriginalesParaDama/PrfODM36.jpeg" },
+    { image: "./img2/PerfumesOriginalesParaDama/PrfODM37.jpeg" },
+    { image: "./img2/PerfumesOriginalesParaDama/PrfODM38.jpeg" },
+    { image: "./img2/PerfumesOriginalesParaDama/PrfODM39.jpeg" },
+    { image: "./img2/PerfumesOriginalesParaDama/PrfODM40.jpeg" },
+    { image: "./img2/PerfumesOriginalesParaDama/PrfODM41.jpeg" },
+    { image: "./img2/PerfumesOriginalesParaDama/PrfODM42.jpeg" }
+  ]
+},
+
+/* === Perfumes Originales Para Caballeros 4 === */
+{
+  category: "Perfumes Originales Para Caballeros",
+  name: "Perfumes Originales Para Caballeros 4",
+  description: "Colección de Perfumes Originales Para Caballeros.",
+  models: [
+    { image: "./img2/PerfumesOriginalesParaDama/PrfODM43.jpeg" },
+    { image: "./img2/PerfumesOriginalesParaDama/PrfODM44.jpeg" },
+    { image: "./img2/PerfumesOriginalesParaDama/PrfODM45.jpeg" },
+    { image: "./img2/PerfumesOriginalesParaDama/PrfODM46.jpeg" },
+    { image: "./img2/PerfumesOriginalesParaDama/PrfODM47.jpeg" },
+    { image: "./img2/PerfumesOriginalesParaDama/PrfODM48.jpeg" },
+    { image: "./img2/PerfumesOriginalesParaDama/PrfODM49.jpeg" },
+    { image: "./img2/PerfumesOriginalesParaDama/PrfODM50.jpeg" },
+    { image: "./img2/PerfumesOriginalesParaDama/PrfODM51.jpeg" },
+    { image: "./img2/PerfumesOriginalesParaDama/PrfODM52.jpeg" },
+    { image: "./img2/PerfumesOriginalesParaDama/PrfODM53.jpeg" },
+    { image: "./img2/PerfumesOriginalesParaDama/PrfODM54.jpeg" },
+    { image: "./img2/PerfumesOriginalesParaDama/PrfODM55.jpeg" },
+    { image: "./img2/PerfumesOriginalesParaDama/PrfODM56.jpeg" },
+    { image: "./img2/PerfumesOriginalesParaDama/PrfODM57.jpeg" }
+  ]
+},
+
+
 
 /* === Perfumes Originales Para Dama === */
 
@@ -2107,62 +2112,6 @@ const products = [
     { image: "./img2/PerfumesOriginalesParaDama/PrfODM17.jpeg" },
     { image: "./img2/PerfumesOriginalesParaDama/PrfODM18.jpeg" },
     { image: "./img2/PerfumesOriginalesParaDama/PrfODM19.jpeg" }
-  ]
-},
-
-/* === Perfumes Originales Para Dama 2 === */
-{
-  category: "Perfumes Originales Para Dama",
-  name: "Perfumes Originales Para Dama 2",
-  description: "Colección de Perfumes Originales Para Dama.",
-  models: [
-    { image: "./img2/PerfumesOriginalesParaDama/PrfODM20.jpeg" },
-    { image: "./img2/PerfumesOriginalesParaDama/PrfODM21.jpeg" },
-    { image: "./img2/PerfumesOriginalesParaDama/PrfODM22.jpeg" },
-    { image: "./img2/PerfumesOriginalesParaDama/PrfODM23.jpeg" },
-    { image: "./img2/PerfumesOriginalesParaDama/PrfODM24.jpeg" },
-    { image: "./img2/PerfumesOriginalesParaDama/PrfODM25.jpeg" },
-    { image: "./img2/PerfumesOriginalesParaDama/PrfODM26.jpeg" },
-    { image: "./img2/PerfumesOriginalesParaDama/PrfODM27.jpeg" },
-    { image: "./img2/PerfumesOriginalesParaDama/PrfODM28.jpeg" },
-    { image: "./img2/PerfumesOriginalesParaDama/PrfODM29.jpeg" },
-    { image: "./img2/PerfumesOriginalesParaDama/PrfODM30.jpeg" },
-    { image: "./img2/PerfumesOriginalesParaDama/PrfODM31.jpeg" },
-    { image: "./img2/PerfumesOriginalesParaDama/PrfODM32.jpeg" },
-    { image: "./img2/PerfumesOriginalesParaDama/PrfODM33.jpeg" },
-    { image: "./img2/PerfumesOriginalesParaDama/PrfODM34.jpeg" },
-    { image: "./img2/PerfumesOriginalesParaDama/PrfODM35.jpeg" },
-    { image: "./img2/PerfumesOriginalesParaDama/PrfODM36.jpeg" },
-    { image: "./img2/PerfumesOriginalesParaDama/PrfODM37.jpeg" },
-    { image: "./img2/PerfumesOriginalesParaDama/PrfODM38.jpeg" }
-  ]
-},
-
-/* === Perfumes Originales Para Dama 3 === */
-{
-  category: "Perfumes Originales Para Dama",
-  name: "Perfumes Originales Para Dama 3",
-  description: "Colección de Perfumes Originales Para Dama.",
-  models: [
-    { image: "./img2/PerfumesOriginalesParaDama/PrfODM39.jpeg" },
-    { image: "./img2/PerfumesOriginalesParaDama/PrfODM40.jpeg" },
-    { image: "./img2/PerfumesOriginalesParaDama/PrfODM41.jpeg" },
-    { image: "./img2/PerfumesOriginalesParaDama/PrfODM42.jpeg" },
-    { image: "./img2/PerfumesOriginalesParaDama/PrfODM43.jpeg" },
-    { image: "./img2/PerfumesOriginalesParaDama/PrfODM44.jpeg" },
-    { image: "./img2/PerfumesOriginalesParaDama/PrfODM45.jpeg" },
-    { image: "./img2/PerfumesOriginalesParaDama/PrfODM46.jpeg" },
-    { image: "./img2/PerfumesOriginalesParaDama/PrfODM47.jpeg" },
-    { image: "./img2/PerfumesOriginalesParaDama/PrfODM48.jpeg" },
-    { image: "./img2/PerfumesOriginalesParaDama/PrfODM49.jpeg" },
-    { image: "./img2/PerfumesOriginalesParaDama/PrfODM50.jpeg" },
-    { image: "./img2/PerfumesOriginalesParaDama/PrfODM51.jpeg" },
-    { image: "./img2/PerfumesOriginalesParaDama/PrfODM52.jpeg" },
-    { image: "./img2/PerfumesOriginalesParaDama/PrfODM53.jpeg" },
-    { image: "./img2/PerfumesOriginalesParaDama/PrfODM54.jpeg" },
-    { image: "./img2/PerfumesOriginalesParaDama/PrfODM55.jpeg" },
-    { image: "./img2/PerfumesOriginalesParaDama/PrfODM56.jpeg" },
-    { image: "./img2/PerfumesOriginalesParaDama/PrfODM57.jpeg" }
   ]
 },
 
