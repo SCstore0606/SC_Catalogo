@@ -2325,6 +2325,19 @@ const categoriesElement =
 const productsContainer =
   document.getElementById("productsContainer");
 
+const defaultCategory = "Tenis";
+
+const notice = document.querySelector(".notice");
+const noticeToggle = document.querySelector(".notice-toggle");
+
+noticeToggle.addEventListener("click", () => {
+  const isExpanded = noticeToggle.getAttribute("aria-expanded") === "true";
+
+  noticeToggle.setAttribute("aria-expanded", String(!isExpanded));
+  noticeToggle.textContent = isExpanded ? "Ver" : "Ocultar";
+  notice.classList.toggle("is-collapsed", isExpanded);
+});
+
 
 /* =========================
    Render categories
@@ -2332,21 +2345,24 @@ const productsContainer =
 
 function renderCategories() {
   const categories = [
-    "Todos",
     ...new Set(products.map(product => product.category))
   ];
 
   categoriesElement.innerHTML = categories
-    .map((category, index) => `
+    .map(category => {
+      const isActive = category === defaultCategory;
+
+      return `
       <button
         type="button"
-        class="${index === 0 ? "active" : ""}"
+        class="${isActive ? "active" : ""}"
         data-category="${category}"
-        aria-pressed="${index === 0}"
+        aria-pressed="${isActive}"
       >
         ${category}
       </button>
-    `)
+    `;
+    })
     .join("");
 
   categoriesElement.addEventListener("click", event => {
@@ -2366,13 +2382,9 @@ function renderCategories() {
 
     const selectedCategory = button.dataset.category;
 
-    // "Todos" displays every product.
-    const filteredProducts =
-      selectedCategory === "Todos"
-        ? products
-        : products.filter(
-            product => product.category === selectedCategory
-          );
+    const filteredProducts = products.filter(
+      product => product.category === selectedCategory
+    );
 
     renderProducts(filteredProducts);
   });
@@ -2544,4 +2556,6 @@ function attachCarouselEvents() {
 ========================= */
 
 renderCategories();
-renderProducts(products);   
+renderProducts(
+  products.filter(product => product.category === defaultCategory)
+);

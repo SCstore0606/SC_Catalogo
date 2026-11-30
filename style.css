@@ -103,7 +103,6 @@ button {
 
 .notice-title {
   display: flex;
-  justify-content: center;
   align-items: center;
   gap: 12px;
   padding-bottom: 16px;
@@ -111,10 +110,44 @@ button {
 }
 
 .notice-title h2 {
-  margin: 0;
+  margin-right: auto;
+}
+
+.notice-toggle {
+  flex-shrink: 0;
+  padding: 8px 14px;
+  border: 1px solid #d4af37;
+  border-radius: 8px;
+  background: #fff;
+  color: #7a5a00;
+  font-weight: 700;
+}
+
+.notice-toggle:hover {
+  background: #faf8f2;
+}
+
+.notice-title h2 {
+  margin-top: 0;
+  margin-bottom: 0;
   color: #b28a20;
   font-size: 23px;
   font-weight: 800;
+}
+
+.notice.is-collapsed {
+  width: fit-content;
+  max-width: 100%;
+  padding: 16px 20px;
+}
+
+.notice.is-collapsed .notice-title {
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+.notice.is-collapsed .notice-content {
+  display: none;
 }
 
 .pin {
