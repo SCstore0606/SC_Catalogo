@@ -367,6 +367,79 @@ button {
   border-color: #222;
 }
 
+.home-button {
+  position: fixed;
+  top: 42vh;
+  right: 20px;
+  z-index: 10;
+  display: flex;
+  width: 84px;
+  height: 84px;
+  align-items: center;
+  justify-content: center;
+  padding: 12px;
+  border: 2px solid #d4af37;
+  border-radius: 50%;
+  background: #222;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+  text-decoration: none;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+  transition: background 0.2s, transform 0.2s;
+}
+
+.home-button:hover {
+  transform: scale(1.06);
+  background: #b28a20;
+}
+
+.home-button:focus-visible {
+  outline: 3px solid #d4af37;
+  outline-offset: 4px;
+}
+
+.home-confirmation {
+  position: fixed;
+  top: 42vh;
+  right: 116px;
+  z-index: 11;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  border: 1px solid #d4af37;
+  border-radius: 12px;
+  background: #fff;
+  color: #222;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);
+  transform: translateY(-50%);
+}
+
+.home-confirmation[hidden] {
+  display: none;
+}
+
+.home-confirmation button {
+  padding: 7px 10px;
+  border: 0;
+  border-radius: 7px;
+  background: #222;
+  color: #fff;
+  font-weight: 700;
+}
+
+.home-confirmation button:hover {
+  background: #b28a20;
+}
+
+.home-confirmation button:focus-visible {
+  outline: 3px solid #d4af37;
+  outline-offset: 3px;
+}
+
 
 /* =========================
    Catalog
@@ -522,6 +595,13 @@ button:focus-visible {
 @media (max-width: 600px) {
   .header h1 {
     font-size: 26px;
+  }
+
+  .home-confirmation {
+    top: calc(42vh + 96px);
+    right: 12px;
+    max-width: calc(100vw - 24px);
+    transform: none;
   }
 
   .catalog {

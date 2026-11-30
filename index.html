@@ -16,7 +16,7 @@
 
 <body>
 
-<header class="header">
+<header class="header" id="inicio">
   <img src="./img/logo.jpg" alt="Logo de SC STORE" class="logo">
 
   <h1>SC STORE</h1>
@@ -83,6 +83,13 @@
   </div>
 </header>
 
+<a class="home-button" href="#inicio" aria-label="Ir al inicio de la página">
+  Ir a Inicio
+</a>
+<div class="home-confirmation" id="home-confirmation" hidden aria-live="polite">
+  <span>Ir al inicio en <strong id="home-countdown">3</strong>…</span>
+  <button type="button" id="cancel-home-navigation">Cancelar</button>
+</div>
 
   <nav
     class="categories"

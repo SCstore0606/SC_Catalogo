@@ -2329,6 +2329,13 @@ const defaultCategory = "Tenis";
 
 const notice = document.querySelector(".notice");
 const noticeToggle = document.querySelector(".notice-toggle");
+const homeButton = document.querySelector(".home-button");
+const homeConfirmation = document.getElementById("home-confirmation");
+const homeCountdown = document.getElementById("home-countdown");
+const cancelHomeNavigation = document.getElementById(
+  "cancel-home-navigation"
+);
+let homeNavigationInterval = null;
 
 noticeToggle.addEventListener("click", () => {
   const isExpanded = noticeToggle.getAttribute("aria-expanded") === "true";
@@ -2336,6 +2343,43 @@ noticeToggle.addEventListener("click", () => {
   noticeToggle.setAttribute("aria-expanded", String(!isExpanded));
   noticeToggle.textContent = isExpanded ? "Ver" : "Ocultar";
   notice.classList.toggle("is-collapsed", isExpanded);
+});
+
+homeButton.addEventListener("click", event => {
+  event.preventDefault();
+
+  if (homeNavigationInterval !== null) return;
+
+  let secondsRemaining = 3;
+  homeCountdown.textContent = String(secondsRemaining);
+  homeConfirmation.hidden = false;
+  cancelHomeNavigation.focus();
+
+  homeNavigationInterval = window.setInterval(() => {
+    secondsRemaining -= 1;
+
+    if (secondsRemaining === 0) {
+      window.clearInterval(homeNavigationInterval);
+      homeNavigationInterval = null;
+      homeConfirmation.hidden = true;
+      homeButton.focus();
+      document.getElementById("inicio").scrollIntoView({
+        behavior: "smooth"
+      });
+      return;
+    }
+
+    homeCountdown.textContent = String(secondsRemaining);
+  }, 1000);
+});
+
+cancelHomeNavigation.addEventListener("click", () => {
+  if (homeNavigationInterval === null) return;
+
+  window.clearInterval(homeNavigationInterval);
+  homeNavigationInterval = null;
+  homeConfirmation.hidden = true;
+  homeButton.focus();
 });
 
 
