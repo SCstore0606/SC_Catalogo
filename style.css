@@ -222,7 +222,6 @@ button {
   flex-direction: column;
   align-items: center;
   gap: 6px;
-  margin-top: 28px;
   padding: 17px;
   border-radius: 14px;
   background: linear-gradient(45deg, #833ab4, #fd1d1d, #fcb045);
@@ -234,12 +233,52 @@ button {
   transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
+.contact-links {
+  display: grid;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+.contact-button {
+  display: flex;
+  min-height: 56px;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 17px;
+  border-radius: 14px;
+  color: #fff;
+  text-align: center;
+  text-decoration: none;
+  font-weight: 800;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.facebook-button {
+  background: #1877f2;
+  box-shadow: 0 5px 15px rgba(24, 119, 242, 0.2);
+}
+
+.whatsapp-button {
+  background: #25d366;
+  box-shadow: 0 5px 15px rgba(37, 211, 102, 0.2);
+}
+
 .instagram-button:hover {
   transform: translateY(-4px);
   box-shadow: 0 9px 22px rgba(131, 58, 180, 0.35);
 }
 
+.contact-button:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 9px 22px rgba(0, 0, 0, 0.2);
+}
+
 .instagram-button:focus-visible {
+  outline: 3px solid #b28a20;
+  outline-offset: 4px;
+}
+
+.contact-button:focus-visible {
   outline: 3px solid #b28a20;
   outline-offset: 4px;
 }
@@ -314,6 +353,11 @@ button {
   .instagram-button {
     padding: 15px;
   }
+
+  .contact-button {
+    padding: 14px 12px;
+    font-size: 14px;
+  }
 }
 
 /* =========================
@@ -323,13 +367,17 @@ button {
 @media (prefers-reduced-motion: reduce) {
   .header .logo,
   .step,
-  .instagram-button {
+  .instagram-button,
+  .contact-button,
+  .footer-social-link {
     transition: none;
   }
 
   .header .logo:hover,
   .step:hover,
-  .instagram-button:hover {
+  .instagram-button:hover,
+  .contact-button:hover,
+  .footer-social-link:hover {
     transform: none;
   }
 }
@@ -575,6 +623,73 @@ button {
   background: #fff;
   color: #666;
   font-size: 13px;
+}
+
+.footer-social {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.footer-social-link {
+  display: inline-flex;
+  width: 44px;
+  height: 44px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  color: #fff;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.footer-social-link:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.2);
+}
+
+.footer-social-link:focus-visible {
+  outline: 3px solid #b28a20;
+  outline-offset: 3px;
+}
+
+.footer-social-link svg {
+  width: 23px;
+  height: 23px;
+}
+
+.footer-social-link path,
+.footer-social-link rect,
+.footer-social-link circle {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+}
+
+.footer-social-link .icon-dot {
+  fill: currentColor;
+  stroke: none;
+}
+
+.footer-facebook svg path {
+  fill: currentColor;
+  stroke: none;
+}
+
+.footer-instagram {
+  background: linear-gradient(45deg, #833ab4, #fd1d1d, #fcb045);
+}
+
+.footer-facebook {
+  background: #1877f2;
+}
+
+.footer-whatsapp {
+  background: #25d366;
+}
+
+.footer p {
+  margin: 0;
 }
 
 
