@@ -2115,10 +2115,10 @@ const products = [
   ]
 },
 
-/* === Perfumes Originales Para Dama 4 === */
+/* === Perfumes Originales Para Dama 2 === */
 {
   category: "Perfumes Originales Para Dama",
-  name: "Perfumes Originales Para Dama 4",
+  name: "Perfumes Originales Para Dama 2",
   description: "Colección de Perfumes Originales Para Dama.",
   models: [
     { image: "./img2/PerfumesOriginalesParaDama/PrfODM58.jpeg" },
@@ -2143,10 +2143,10 @@ const products = [
   ]
 },
 
-/* === Perfumes Originales Para Dama 5 === */
+/* === Perfumes Originales Para Dama 3 === */
 {
   category: "Perfumes Originales Para Dama",
-  name: "Perfumes Originales Para Dama 5",
+  name: "Perfumes Originales Para Dama 3",
   description: "Colección de Perfumes Originales Para Dama.",
   models: [
     { image: "./img2/PerfumesOriginalesParaDama/PrfODM77.jpeg" },
@@ -2171,10 +2171,10 @@ const products = [
   ]
 },
 
-/* === Perfumes Originales Para Dama 6 === */
+/* === Perfumes Originales Para Dama 4 === */
 {
   category: "Perfumes Originales Para Dama",
-  name: "Perfumes Originales Para Dama 6",
+  name: "Perfumes Originales Para Dama 4",
   description: "Colección de Perfumes Originales Para Dama.",
   models: [
     { image: "./img2/PerfumesOriginalesParaDama/PrfODM96.jpeg" },
@@ -2198,10 +2198,10 @@ const products = [
   ]
 },
 
-/* === Perfumes Originales Para Dama 7 === */
+/* === Perfumes Originales Para Dama 5 === */
 {
   category: "Perfumes Originales Para Dama",
-  name: "Perfumes Originales Para Dama 7",
+  name: "Perfumes Originales Para Dama 5",
   description: "Colección de Perfumes Originales Para Dama.",
   models: [
     { image: "./img2/PerfumesOriginalesParaDama/PrfODM115.jpeg" },
@@ -2226,10 +2226,10 @@ const products = [
   ]
 },
 
-/* === Perfumes Originales Para Dama 8 === */
+/* === Perfumes Originales Para Dama 6 === */
 {
   category: "Perfumes Originales Para Dama",
-  name: "Perfumes Originales Para Dama 8",
+  name: "Perfumes Originales Para Dama 6",
   description: "Colección de Perfumes Originales Para Dama.",
   models: [
     { image: "./img2/PerfumesOriginalesParaDama/PrfODM134.jpeg" },
@@ -2254,10 +2254,10 @@ const products = [
   ]
 },
 
-/* === Perfumes Originales Para Dama 9 === */
+/* === Perfumes Originales Para Dama 7 === */
 {
   category: "Perfumes Originales Para Dama",
-  name: "Perfumes Originales Para Dama 9",
+  name: "Perfumes Originales Para Dama 7",
   description: "Colección de Perfumes Originales Para Dama.",
   models: [
     { image: "./img2/PerfumesOriginalesParaDama/PrfODM153.jpeg" },
@@ -2282,10 +2282,10 @@ const products = [
   ]
 },
 
-/* === Perfumes Originales Para Dama 10 === */
+/* === Perfumes Originales Para Dama 8 === */
 {
   category: "Perfumes Originales Para Dama",
-  name: "Perfumes Originales Para Dama 10",
+  name: "Perfumes Originales Para Dama 8",
   description: "Colección de Perfumes Originales Para Dama.",
   models: [
     { image: "./img2/PerfumesOriginalesParaDama/PrfODM172.jpeg" },
